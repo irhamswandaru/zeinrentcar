@@ -1,0 +1,211 @@
+/* =========================================
+   GLOBAL STYLES (Monokrom Matte / Doff)
+   ========================================= */
+html,
+body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: #f4f6f9;
+    /* Abu-abu kertas (lebih soft) */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #343a40;
+    /* Teks abu tua, bukan hitam pekat */
+}
+
+.main-content {
+    flex: 1;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: #212529;
+    /* Hitam Doff */
+}
+
+/* =========================================
+   NAVBAR (Hitam Doff - Bootstrap Dark)
+   ========================================= */
+.navbar {
+    background-color: #0067cd !important;
+    /* Warna khas Bootstrap Dark (Matte) */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    /* Shadow tipis (Flat look) */
+    border-bottom: 1px solid #1a1e21;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #ffffff !important;
+}
+
+.nav-link {
+    color: #adb5bd !important;
+    /* Abu-abu soft */
+    transition: all 0.2s ease;
+    font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #ffffff !important;
+}
+
+/* =========================================
+   CARDS (Putih Matte)
+   ========================================= */
+.dashboard-card,
+.card {
+    border: 1px solid #dee2e6;
+    /* Border tipis pengganti shadow tebal */
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    /* Shadow sangat tipis */
+    transition: all 0.2s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================================
+   BUTTONS (Hitam Doff)
+   ========================================= */
+.btn {
+    border-radius: 6px;
+    font-weight: 600;
+    padding: 8px 16px;
+    transition: 0.2s;
+}
+
+/* Tombol Utama (Hitam Doff) */
+.btn-primary,
+.btn-dark {
+    background-color: #0067cd;
+    /* Hitam Matte */
+    border-color: #212529;
+    color: #ffffff;
+}
+
+.btn-primary:hover,
+.btn-dark:hover {
+    background-color: #0067cd;
+    /* Sedikit lebih gelap saat hover */
+    border-color: #1a1e21;
+}
+
+/* Tombol Secondary (Outline Abu) */
+.btn-outline-secondary {
+    color: #495057;
+    border-color: #ced4da;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #212529;
+    color: #fff;
+    border-color: #212529;
+}
+
+/* Tombol Danger (Merah Doff) */
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+/* =========================================
+   TABLES
+   ========================================= */
+.table {
+    margin-bottom: 0;
+    color: #212529;
+}
+
+.table thead {
+    background-color: #e9ecef;
+    /* Abu-abu terang matte */
+    color: #495057;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* =========================================
+   BADGES (Status Indikator Matte)
+   ========================================= */
+.badge {
+    padding: 6px 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border-radius: 4px;
+    /* Sudut sedikit lebih kotak */
+}
+
+/* Status: Menunggu / Pending (Abu-abu Doff) */
+.badge-rented,
+.badge-pending {
+    background-color: #6c757d;
+    color: #ffffff;
+    border: none;
+}
+
+/* Status: Sedang Jalan / Active (Hitam Doff) */
+.badge-admin,
+.badge-active {
+    background-color: #212529;
+    /* Hitam Matte */
+    color: #ffffff;
+    border: none;
+}
+
+/* Status: Selesai / Completed (Putih dengan Border) */
+.badge-available,
+.badge-completed {
+    background-color: #f8f9fa;
+    color: #212529;
+    border: 1px solid #212529;
+}
+
+/* Status: Batal / Maintenance (Merah Bata / Gelap) */
+.badge-maintenance,
+.badge-cancel {
+    background-color: #343a40;
+    color: #adb5bd;
+    text-decoration: line-through;
+}
+
+/* =========================================
+   UTILITIES
+   ========================================= */
+.img-car {
+    width: 90px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #dee2e6;
+}
+
+footer {
+    background-color: #ffffff;
+    border-top: 1px solid #dee2e6;
+    color: #6c757d;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
